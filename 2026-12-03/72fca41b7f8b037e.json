@@ -1,0 +1,11 @@
+{
+ "snapshot_id": "72fca41b7f8b037e",
+ "source_id": "deal-stepfun-stepcode",
+ "url": "https://platform.stepfun.com/step-code",
+ "http_status": 200,
+ "fetched_at": "2026-12-03T06:00:54+08:00",
+ "html_sha256": "72fca41b7f8b037e8ff50bd7c8288169eb5bc223eb9bb0bddd05d76edd12a41a",
+ "text_hash": "d99b5a7294914fb6d622279424968abe31a86a75251760ca2ce861895025c192",
+ "text_snippet": "阶跃星辰开放平台 开放平台 模型 文档 开发者资源 Step Plan Step Code AI Studio 阶跃星辰官网 登录 EN 全新旗舰模型现已上线 Step Code 与 Step 5 深度集成，在桌面端或终端推进长程开发 从复杂需求直达可交付的代码与可分享的链接 下载 mac 桌面端 下载 Windows 桌面端 桌面端 终端 桌面端 终端 高效可交付 从长程任务、站点发布到 Step 5 深度集成，三件事决定一次开发能否顺利交付。 长程任务 连续数小时的编码任务，上下文不丢、逻辑不断档；跨文件修改由子 agent 并行分担。 站点发布 本地页面构建完，一条命令发布为可访问的站点，支持版本与回滚，链接直接发出去。 Step 5 深度集成 深度集成阶跃星辰的 Step 5 模型并接入 Step Plan。用户可在 Step Code 内查看模型用量与套餐额度，并通过官方入口按活动规则领取福利。 Step Plan 套餐额度 Step Plan 登录 Step Plan ，即可把账户中的模型额度用于 Step Code ；也支持开放平台 Key 与自定义模型端点。 月付 季付 年付 Studio 可额外使用相当于套餐 40% 的专属创作额度。地址： studio.stepfun.com 如需企业或批量采购，可 联系我们 下载桌面端，先跑起来 下载 mac 桌面端 下载 Windows 桌面端 或从终端开始 curl -fsSL https://static-openapi.stepfun.com/stepcode/install.sh | bash 复制命令 GitHub 源码 加入交流群 Scale up for everyone 平台服务支持 模型 旗舰基模 Step 5 Step 5 Preview Step 3.7 Flash Step 3.5 Flash 语音交互 StepAudio 3 Realtime StepAudio 3 TTS StepAudio 3 Gen StepAudio 3 Music StepAudio 3 ASR 产品 Step Code AI Studio API 开放平台 开发者资源 文档 Builder Program 加入开发者社区 关于我们 公司介绍 加入我们 模型名称：阶跃大模型 沪公网安备31010402333581 备案号：Shanghai-JieYue-20231106 沪ICP备2023019222号-3 Copyright © 2023 上海阶跃星辰智能科技股份有限公司 地址：上海市徐汇区云锦路701号30层",
+ "visibility": "public"
+}
