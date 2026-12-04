@@ -1,0 +1,11 @@
+{
+ "snapshot_id": "877812f760d31af8",
+ "source_id": "page-huawei-codearts-offers",
+ "url": "https://support.huaweicloud.com/offers-codeartsagent/codeartsagent_offers_0004.html",
+ "http_status": 200,
+ "fetched_at": "2026-12-05T03:53:24+08:00",
+ "html_sha256": "877812f760d31af8e3f453e75589b3352c719d1e6ff240ca87bc7bbbcba205c5",
+ "text_hash": "b34d253b063b442045a860a2e11af2e7fc2b579a8d2146da8d8ecfe0ee8f9fc3",
+ "text_snippet": "Security Verification Protected by Tencent Cloud EdgeOne",
+ "visibility": "public"
+}
