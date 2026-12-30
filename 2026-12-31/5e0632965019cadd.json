@@ -1,0 +1,11 @@
+{
+ "snapshot_id": "5e0632965019cadd",
+ "source_id": "deal-sensenova-tokenplan",
+ "url": "https://www.sensenova.cn/token-plan",
+ "http_status": 200,
+ "fetched_at": "2026-12-31T00:00:14+08:00",
+ "html_sha256": "5e0632965019cadd5fce67f3b9aacdbc24cfbc26528e1a65bfb8f14d2f20ce6d",
+ "text_hash": "9cd329a8f642a4559d13ddb4ee4fdb4ab1b14545b8a6d94c8d024a6a95e06443",
+ "text_snippet": "日日新 - 商汤科技大模型平台 | SenseNova Token Plan 文档 控制台 商汤官网 English 问题反馈 SenseNova Token Plan SenseNova Token Plan 是日日新大模型订阅服务，通过精选模型及用量额度，为 AI Agent、办公工作流和开发场景提供模型调用能力。 01 / SUBSCRIPTION PLANS 选择适合你的 Token Plan 套餐加载中... 02 / COMPARE PLANS 套餐权益 比较各档套餐的模型支持及积分额度。 全部权益 模型支持 积分与额度 权益项目 “待确认”表示尚未配置套餐级权益，不能理解为支持或不支持。Free 权益参照官网公开内容，具体以正式订阅协议为准。 03 / FREQUENTLY ASKED QUESTIONS 常见问题 快速了解订阅、积分与模型调用的相关信息。 免费套餐可以使用哪些模型？ − 现有官网公测信息显示 Free 支持 SenseNova 6.8 Flash Lite 与 SenseNova U1 Fast，最多 20 个 API Key，60,000 积分 / 5 小时。特殊模型另有规则，具体以官方文档为准。 积分什么时候刷新？未用积分能否累计？ + 现有 Free 公测页面展示 60,000 积分 / 5 小时。实际刷新时点、未使用积分能否结转、各付费档周期规则均需补充正式说明。 不同模型的积分如何抵扣？ + 待补充：各模型的输入 / 输出 Token 抵扣比例、可能的缓存规则、图片调用折算口径，以及完整计算示例。 不同订阅套餐支持哪些模型？ + 请参考页面中的「套餐权益对比」。当前未确认的付费档权益均以「待确认」标记，上线前需根据实际配置完成核验。 订阅如何升级、续费或取消？ + 待补充：升级规则、生效时点、自动续费、取消订阅、退款以及权益到期的处理方式。 协议条款与服务说明 订阅前请仔细阅读相关服务协议；正式购买流程需增加协议确认交互。 SenseNova Token Plan 自动续费服务规则 ↗ 用户服务协议 ↗ 隐私政策 ↗ 沪 ICP 备 19044592 号-3 | 沪公网安备 31010402009327号 © 2014-2025 SenseTime. All Rights Reserved. 上海商汤智能科技有限公司 上海商汤智能科技有限公司是商汤集团旗下子公司",
+ "visibility": "public"
+}
